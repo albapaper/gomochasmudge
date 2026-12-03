@@ -31,16 +31,38 @@ void factorial_sum() {
     (void)acc;
 }
 
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
+void triangular_number() {
+    int n = 12;
+    int tri = n * (n + 1) / 2;
+    (void)tri;
+}
+
 extern "C" int amber_canyon();
-extern "C" void prime_hollow();
-extern "C" void cedar_fjord();
+extern "C" void gentle_marble();
+extern "C" void clever_signal();
+extern "C" void amber_maple();
+extern "C" void brisk_cove();
 
 int main() {
     vector_reverse();
     small_factorial();
     geometric_sum();
     factorial_sum();
-    prime_hollow();
-    cedar_fjord();
+    reverse_digits();
+    triangular_number();
+    gentle_marble();
+    clever_signal();
+    amber_maple();
+    brisk_cove();
     return amber_canyon();
 }
