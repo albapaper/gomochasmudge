@@ -47,11 +47,26 @@ void triangular_number() {
     (void)tri;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int amber_canyon();
-extern "C" void gentle_marble();
-extern "C" void clever_signal();
-extern "C" void amber_maple();
-extern "C" void brisk_cove();
+extern "C" void sable_canyon();
+extern "C" void calm_lantern();
+extern "C" void brisk_marble();
+extern "C" void vivid_marble();
 
 int main() {
     vector_reverse();
@@ -60,9 +75,11 @@ int main() {
     factorial_sum();
     reverse_digits();
     triangular_number();
-    gentle_marble();
-    clever_signal();
-    amber_maple();
-    brisk_cove();
+    sum_evens();
+    collect_triples();
+    sable_canyon();
+    calm_lantern();
+    brisk_marble();
+    vivid_marble();
     return amber_canyon();
 }
