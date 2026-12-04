@@ -62,11 +62,27 @@ void collect_triples() {
     (void)total;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int amber_canyon();
-extern "C" void sable_canyon();
-extern "C" void calm_lantern();
-extern "C" void brisk_marble();
-extern "C" void vivid_marble();
+extern "C" void lucid_beacon();
+extern "C" void ivory_willow();
+extern "C" void lunar_meadow();
+extern "C" void frost_grove();
 
 int main() {
     vector_reverse();
@@ -77,9 +93,11 @@ int main() {
     triangular_number();
     sum_evens();
     collect_triples();
-    sable_canyon();
-    calm_lantern();
-    brisk_marble();
-    vivid_marble();
+    binomial_small();
+    count_spaces();
+    lucid_beacon();
+    ivory_willow();
+    lunar_meadow();
+    frost_grove();
     return amber_canyon();
 }
